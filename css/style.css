@@ -2223,6 +2223,69 @@ textarea.form-control {
     }
 }
 
+@media (max-width: 480px) {
+    .hero-ctas {
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-ctas .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-badges {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .project-card {
+        padding: 24px 18px;
+    }
+
+    .project-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .project-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .contact-form-card {
+        padding: 24px 18px;
+    }
+}
+
+@media (max-width: 380px) {
+    :root {
+        --orbit-inner-radius: 80px;
+        --orbit-outer-radius: 126px;
+        --orbit-stage-size: 280px;
+        --orbit-avatar-size: 108px;
+        --orbit-icon-size: 28px;
+        --section-gap: 50px;
+    }
+
+    .orbit-icon-svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .hero-title {
+        font-size: 2.15rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
 /* --------------------------------------------------------------------------
    14. Cinematic Scroll-Triggered Text & Section Reveal Animations
    -------------------------------------------------------------------------- */
